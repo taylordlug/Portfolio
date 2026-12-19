@@ -136,12 +136,60 @@
             color: var(--text-muted);
             font-size: 0.9rem;
         }
-    </style>
+        .header-row {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.avatar {
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--border);
+    flex-shrink: 0;
+}
+
+.resume-btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.55rem 1rem;
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.resume-btn:hover {
+    background-color: rgba(88, 166, 255, 0.12);
+}
+    </style> 
 </head>
 <body>
     <div class="container">
         <!-- HEADER & CONTACT -->
         <header>
+    <div class="header-row">
+        <img src="profile.jpg" alt="Taylor Dlugopolski" class="avatar">
+        <div>
+            <h1>Taylor Dlugopolski</h1>
+            <div class="subtitle">Cybersecurity Specialist | Systems &amp; Network Administration</div>
+            <div class="contact-links">
+                <a href="mailto:tdlugopolski@outlook.com">Email</a>
+                <a href="https://www.linkedin.com/in/taylor-dlugopolski/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://github.com/taylordlug" target="_blank" rel="noopener">GitHub</a>
+                <span>Oklahoma / Remote</span>
+            </div>
+            <a href="Taylor_Dlugopolski_Resume.pdf" download="Taylor_Dlugopolski_Resume.pdf" class="resume-btn">
+                Download Resume
+            </a>
+        </div>
+    </div>
+</header>
             <h1>Taylor Dlugopolski</h1>
             <div class="subtitle">Cybersecurity Specialist | Systems & Network Administration</div>
             <div class="contact-links">
