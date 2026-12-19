@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taylor Dlugopolski | Cybersecurity & IT Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --text-main: #e6edf3;
+            --text-muted: #8b949e;
+            --accent: #58a6ff;
+            --border: #30363d;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            color: var(--accent);
+            font-size: 1.1rem;
+            margin-top: 0.25rem;
+            font-weight: 500;
+        }
+
+        .contact-links {
+            margin-top: 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+        }
+
+        .contact-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        .contact-links a:hover {
+            color: var(--accent);
+        }
+
+        section {
+            margin-bottom: 2.5rem;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 0.4rem;
+        }
+
+        p {
+            color: var(--text-main);
+            margin-bottom: 1rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 1.25rem;
+        }
+
+        .card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .card a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .card a:hover {
+            text-decoration: underline;
+        }
+
+        .list-item {
+            margin-bottom: 1rem;
+        }
+
+        .list-item strong {
+            display: block;
+            font-size: 1.05rem;
+        }
+
+        .list-item span {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER & CONTACT -->
+        <header>
+            <h1>Taylor Dlugopolski</h1>
+            <div class="subtitle">Cybersecurity Specialist | Systems & Network Administration</div>
+            <div class="contact-links">
+                <a href="mailto:tdlugopolski@outlook.com">Email</a>
+                <a href="https://www.linkedin.com/in/taylor-dlugopolski/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/taylordlug" target="_blank">GitHub</a>
+                <a href="#">Location: Oklahoma / Remote</a>
+            </div>
+        </header>
+
+        <!-- SUMMARY & ABOUT ME -->
+        <section id="about">
+            <h2>Summary & About Me</h2>
+            <p>
+                Disciplined technical leader transitioning from a 20-year military career into cybersecurity and enterprise systems administration. Combining decades of operational leadership with hands-on experience in network traffic analysis, virtualization, Linux hardening, and cloud fundamentals.
+            </p>
+            <p>
+                Outside of formal coursework, I build and maintain multi-OS virtualization labs to test security controls, analyze packet captures, and automate routine administration tasks.
+            </p>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Multi-OS Security Home Lab</h3>
+                    <p>Virtualized environment running Windows Server, Windows 11, Kali Linux, and Rocky Linux for vulnerability testing and system hardening.</p>
+                    <a href="https://github.com/yourusername/project-1" target="_blank">View Documentation &rarr;</a>
+                </div>
+                <div class="card">
+                    <h3>Network Traffic & Packet Analysis</h3>
+                    <p>Deep-packet inspection and intrusion detection workflows built using Wireshark and Zeek to identify anomalous traffic patterns.</p>
+                    <a href="https://github.com/taylordlug/project-2" target="_blank">View Repository &rarr;</a>
+                </div>
+                <div class="card">
+                    <h3>Linux & Bash Automation Scripts</h3>
+                    <p>Collection of administrative and security-auditing shell scripts for log parsing, permissions auditing, and baseline checks.</p>
+                    <a href="https://github.com/yourusername/project-3" target="_blank">View Code &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education">
+            <h2>Education</h2>
+            <div class="list-item">
+                <strong>Bachelor of Science in Cybersecurity</strong>
+                <span>Full Sail University &bull; Graduated: February 2027</span>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS -->
+        <section id="certifications">
+            <h2>Certifications</h2>
+            <div class="list-item">
+                <strong>CompTIA Security+ (SY0-701)</strong>
+                <span>In Progress &bull; Target Completion: Early 2027</span>
+            </div>
+            <div class="list-item">
+                <strong>IBM Cloud Computing Fundamentals</strong>
+                <span>IBM SkillsBuild &bull; Completed / In Progress</span>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
